@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "cursedarms:blue_staff" },
+    { "item": "cursedarms:red_staff" },
+    { "item": "minecraft:nether_star" }
+  ],
+  "result": { "item": "cursedarms:purple_staff" }
+}

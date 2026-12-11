@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" E ", "NDN", " S "],
+  "key": {
+    "E": { "item": "minecraft:echo_shard" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "D": { "item": "minecraft:diamond_sword" },
+    "S": { "item": "minecraft:blaze_rod" }
+  },
+  "result": { "item": "cursedarms:rift_blade" }
+}

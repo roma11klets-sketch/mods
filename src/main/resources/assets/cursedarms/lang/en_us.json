@@ -1,0 +1,21 @@
+{
+  "itemGroup.cursedarms": "Cursed Arms",
+
+  "item.cursedarms.blue_staff": "Staff of Blue",
+  "item.cursedarms.blue_staff.desc": "Right click: an attraction orb pulls everything in",
+  "item.cursedarms.red_staff": "Staff of Red",
+  "item.cursedarms.red_staff.desc": "Right click: explosive shot that blasts enemies away",
+  "item.cursedarms.purple_staff": "Staff of Purple",
+  "item.cursedarms.purple_staff.desc": "Right click: a slow orb that erases everything in its path",
+  "item.cursedarms.thunder_staff": "Thunder Staff",
+  "item.cursedarms.thunder_staff.desc": "Right click: lightning where you look, plus chain lightning",
+  "item.cursedarms.rift_blade": "Rift Blade",
+  "item.cursedarms.rift_blade.desc": "Right click: a cutting wave for 14 blocks",
+  "item.cursedarms.cursed_bomb": "Cursed Bomb",
+  "item.cursedarms.cursed_bomb.desc": "Explosion, fire and withering",
+
+  "tooltip.cursedarms.combo": "Blue + Red in separate hands = Purple",
+
+  "entity.cursedarms.technique_orb": "Technique Orb",
+  "entity.cursedarms.cursed_bomb": "Cursed Bomb"
+}

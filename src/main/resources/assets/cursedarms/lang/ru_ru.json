@@ -1,0 +1,21 @@
+{
+  "itemGroup.cursedarms": "Cursed Arms",
+
+  "item.cursedarms.blue_staff": "Посох Синего",
+  "item.cursedarms.blue_staff.desc": "ПКМ: сгусток притяжения затягивает всё вокруг",
+  "item.cursedarms.red_staff": "Посох Красного",
+  "item.cursedarms.red_staff.desc": "ПКМ: взрывной снаряд, отбрасывающий врагов",
+  "item.cursedarms.purple_staff": "Посох Пурпура",
+  "item.cursedarms.purple_staff.desc": "ПКМ: медленный шар стирает всё на пути",
+  "item.cursedarms.thunder_staff": "Посох Грома",
+  "item.cursedarms.thunder_staff.desc": "ПКМ: молния в точку взгляда и цепная молния",
+  "item.cursedarms.rift_blade": "Клинок Рассечения",
+  "item.cursedarms.rift_blade.desc": "ПКМ: режущая волна на 14 блоков",
+  "item.cursedarms.cursed_bomb": "Проклятая бомба",
+  "item.cursedarms.cursed_bomb.desc": "Взрыв, огонь и иссушение",
+
+  "tooltip.cursedarms.combo": "Синий + Красный в разных руках = Пурпур",
+
+  "entity.cursedarms.technique_orb": "Сгусток техники",
+  "entity.cursedarms.cursed_bomb": "Проклятая бомба"
+}

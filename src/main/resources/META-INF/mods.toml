@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="cursedarms"
+version="1.0.0"
+displayName="Cursed Arms"
+description='''
+Посохи Синего, Красного и Пурпура, громовой посох, клинок рассечения и проклятые бомбы.
+'''
+
+[[dependencies.cursedarms]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.cursedarms]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
